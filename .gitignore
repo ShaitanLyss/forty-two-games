@@ -1,0 +1,8 @@
+# Built by CI from src/
+forty-two-games.html
+_site/
+
+# Local working files
+shots/
+src/research/
+.playwright-mcp/
