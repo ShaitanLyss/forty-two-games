@@ -1,0 +1,10 @@
+// The story of each scored game. Points and numbers come from results.json (research/score.mjs --page writes it).
+// The build stops if a scored game has no story here.
+export const STORY={
+'2026-12-31T12:24':{best:'From 5:33 to 6:18 you killed Kindred, Jayce and Neeko in a row, and your lane was won.',cost:'Your team was 6,000 gold ahead at 16:00. You died seven times after that, and the one at 24:55 gave them Baron 41 seconds later.'},
+'2026-12-31T13:06':{best:'At 35:15 you helped kill Jhin and killed Smolder. Elder Dragon and the top inhibitor followed.',cost:'You died at 30:52 with an 8,000 gold lead. They took Baron 46 seconds later.'},
+'2026-12-31T13:47':{best:'At 21:12 you were losing, and you killed LeBlanc and Viktor in mid. The inner tower and Baron followed.',cost:'You died in bot lane at 25:09, and a tower and a dragon went with it.'},
+'2026-12-31T14:24':{best:'At 25:06 you killed Rengar top, helped kill Caitlyn, then broke the base tower and inhibitor. Baron was next.',cost:'Almost nothing: one costly death, to Rengar at 4:39.',feel:'It was too easy, and he always plays the same.'},
+'2026-12-31T15:09':{best:'You were still behind at 27:37 when you helped kill Sett. Baron came 34 seconds later, and by 31:00 you were 4,900 gold ahead.',cost:'Eight deaths by 18:06, half of them within 10 seconds of a kill.',feel:'It was too easy, and he always plays the same.'},
+'2026-12-31T15:51':{best:'You ganked bot at level 1 to save a losing lane, saw the wave coming back, and came back for two kills on Jhin. Vayne went from 100 gold behind to 634 ahead in three minutes, and ended the richest player in the game.',cost:'At 20:16 and 29:44 you went in for teammates who were already lost.',feel:'You had a huge impact, even though it was a fill.'},
+'2026-12-31T16:24':{best:'At 17:22, 6,000 gold behind, you helped kill Lucian and Warwick. Herald, two towers and a 4,600 gold swing followed, and you never died again.',cost:'At 12:21 and 15:59 you were still in the fight after Leona had died.'}};
