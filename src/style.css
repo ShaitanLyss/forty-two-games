@@ -79,6 +79,13 @@ background:conic-gradient(var(--c) calc(var(--p,0)*1%),color-mix(in oklab,var(--
 .rules{margin-top:52px;display:grid;grid-template-columns:repeat(3,1fr);gap:36px}
 .rules h3{font-size:1.4rem;margin-bottom:6px}.rules p{color:var(--dim)}
 
+/* focus */
+.vis.first{margin-top:40px}.big1{font:400 clamp(1.5rem,3vw,2.3rem)/1.25 var(--display);color:var(--ink)!important;margin:6px 0 12px;max-width:none!important}.vis.first strong{color:var(--acc);font-weight:400}
+.kwd{display:grid;grid-template-columns:repeat(3,1fr);gap:36px;margin-top:48px}.kwd h3{font-size:1.7rem;margin-bottom:14px;display:flex;align-items:center;gap:10px}
+.kwd h3::before{content:'';border:8px solid transparent}.kwd .up h3::before{border-bottom-color:#5fe0a0;border-top:0}.kwd .dn h3::before{border-top-color:#ff7a6b;border-bottom:0}.kwd .ev h3::before{border:0;width:16px;height:4px;border-radius:4px;background:#e6c66a}
+.kwd ul.tick{gap:16px}.kwd li b{display:block;color:var(--ink);font-weight:700;line-height:1.3}.kwd .up li::before{background:#5fe0a0}.kwd .ev li::before{background:#e6c66a}.kwd .dn li::before{background:#ff7a6b}
+.goalh{font-size:1.7rem;margin-top:56px}.ask.goals{margin-top:18px}
+
 /* role intro */
 .role .big{display:flex;align-items:baseline;gap:20px;flex-wrap:wrap}
 .role .big small{font:400 1.35rem var(--display);color:var(--acc)}
@@ -264,7 +271,7 @@ footer p{max-width:80ch;margin-bottom:8px}
 #rail{width:64px}
 .path{grid-template-columns:1fr;gap:22px}.path::before{left:27px;right:auto;top:20px;bottom:30px;width:2px;height:auto;background:linear-gradient(#9fc6ff,#4fe3b4,#ff9d45,#9fc6ff,#4fe3b4,#ff9d45,#9fc6ff)}
 .path li{display:grid;grid-template-columns:56px 1fr;column-gap:18px;text-align:left}.path .node{grid-row:span 2;margin:0}.path h3{margin:0 0 4px}.faces{display:flex;flex-wrap:wrap;gap:6px 14px}
-.rules,.pick,.pick.two,.ask,.cols{grid-template-columns:1fr}.pick>div+div{padding-left:0;border-left:0;border-top:1px solid var(--line)}
+.rules,.pick,.pick.two,.ask,.cols,.kwd{grid-template-columns:1fr}.pick>div+div{padding-left:0;border-left:0;border-top:1px solid var(--line)}
 .moons,.moons.five,.steps,.clock{grid-template-columns:1fr 1fr}.clock{gap:26px 0}.nums{grid-template-columns:1fr 1fr}.combos li,.mu,.mech,.abe,.states,.gd{grid-template-columns:1fr}.tiers li{grid-template-columns:70px 1fr}.tiers p{grid-column:1/-1}
 .flow{grid-template-columns:1fr;gap:20px}.flow::before{width:4px;height:auto;top:8px;bottom:20px;left:9px;right:auto}.flow li{padding:0 0 0 42px}
 .pal{grid-template-columns:1fr}.pal .m{margin-top:14px}
