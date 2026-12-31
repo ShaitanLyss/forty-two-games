@@ -15,7 +15,7 @@ return `<div class="deep shop"><h3>What to buy</h3><p class="si">${g.intro}</p>
 <div class="abe">${li('Ahead','up',g.ahead)}${li('Even','ev',g.even)}${li('Behind','dn',g.behind)}</div></div>`};
 const deep=(k,vis)=>{const g=C[k];return `${vis||''}
 ${shop(k)}
-${g.mech?`<div class="deep"><h3>Mechanics to practise</h3><ul class="mech">${g.mech.map(([k,n,t,tag])=>`<li><kbd>${k}</kbd><div><b>${n}</b>${tag?`<em>${tag}</em>`:''}<p>${t}</p></div></li>`).join('')}</ul></div>`:`<p class="same">Mechanics, combos and the tower trick are the same as in bot lane. <a href="#ziggs">Go back to them</a></p>`}
+${g.mech?`<div class="deep"><h3>Mechanics to practise</h3><dl class="nums">${g.nums.map(([v,l])=>`<div><dt>${l}</dt><dd>${v}</dd></div>`).join('')}</dl><ul class="mech">${g.mech.map(([k,n,t,tag])=>`<li><kbd>${k}</kbd><div><b>${n}</b>${tag?`<em>${tag}</em>`:''}<p>${t}</p></div></li>`).join('')}</ul></div>`:`<p class="same">Mechanics, combos and the tower trick are the same as in bot lane. <a href="#ziggs">Go back to them</a></p>`}
 ${g.combos?`<div class="deep"><h3>Combos</h3><ul class="combos">${g.combos.map(([n,s,t])=>`<li><b>${n}</b><span class="seq">${keys(s)}</span><span>${t}</span></li>`).join('')}</ul></div>`:''}
 ${g.pals?`<div class="deep pals"><h3>Best supports</h3><div class="row">${g.pals[0].map(n=>`<span>${ic('c',n)}${n}</span>`).join('')}</div><p>${g.pals[1]}</p></div>`:''}
 <div class="deep"><h3>Matchups, one by one</h3><ul class="mu">${g.mu.map(([n,t,o])=>`<li>${ic('c',n)}<div><b>${n}</b><p>${t}${o?' <i>(my own advice)</i>':''}</p></div></li>`).join('')}</ul></div>
