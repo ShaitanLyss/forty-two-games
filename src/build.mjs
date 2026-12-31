@@ -9,6 +9,7 @@ const match=(g,b)=>`<div class="match"><div><h3>Pick into</h3>${ch(g)}</div><div
 const how=a=>`<div class="how">${a.map(([t,p])=>`<div><h3>${t}</h3><p>${p}</p></div>`).join('')}</div>`;
 const keys=s=>s.split(' ').map(k=>`<kbd${k==='AA'?' class="aa"':''}>${k==='AA'?'Auto':k}</kbd>`).join('');
 const deep=(k,vis)=>{const g=C[k];return `${vis||''}
+${g.mech?`<div class="deep"><h3>Mechanics to practise</h3><ul class="mech">${g.mech.map(([k,n,t,tag])=>`<li><kbd>${k}</kbd><div><b>${n}</b>${tag?`<em>${tag}</em>`:''}<p>${t}</p></div></li>`).join('')}</ul></div>`:`<p class="same">Mechanics, combos and the tower trick are the same as in bot lane. <a href="#ziggs">Go back to them</a></p>`}
 ${g.combos?`<div class="deep"><h3>Combos</h3><ul class="combos">${g.combos.map(([n,s,t])=>`<li><b>${n}</b><span class="seq">${keys(s)}</span><span>${t}</span></li>`).join('')}</ul></div>`:''}
 ${g.pals?`<div class="deep pals"><h3>Best supports</h3><div class="row">${g.pals[0].map(n=>`<span>${ic('c',n)}${n}</span>`).join('')}</div><p>${g.pals[1]}</p></div>`:''}
 <div class="deep"><h3>Matchups, one by one</h3><ul class="mu">${g.mu.map(([n,t,o])=>`<li>${ic('c',n)}<div><b>${n}</b><p>${t}${o?' <i>(my own advice)</i>':''}</p></div></li>`).join('')}</ul></div>
