@@ -1,6 +1,6 @@
 # Forty-two games to find your main
 
-A League of Legends plan in one page: five champions, three roles, seven blocks of six games. Each game is scored from its match data, and the averages show which role suits you.
+A League of Legends plan in one page: nine champions, three roles, seven blocks of six games. Each game is scored from its match data, and the averages show which role suits you.
 
 **[Open the page](https://shaitanlyss.github.io/forty-two-games/)**
 
