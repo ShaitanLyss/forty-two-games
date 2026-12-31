@@ -1,30 +1,32 @@
 {
- "sample": 20,
+ "sample": 8,
  "you": {
   "phase": [
-   1.84,
-   3.29,
-   3.3
+   3.11,
+   3.89,
+   5.3
   ],
-  "withIt": 1.5,
-  "without": 0.94,
-  "after": 0.26,
+  "withIt": 1.7,
+  "without": 1.03,
+  "payoff": 0.45,
+  "afterKill": 0.11,
   "pts": {
-   "fight": 0.75,
-   "lead": 0.6,
-   "used": 0.45,
-   "clean": 0.2
+   "fight": 0.88,
+   "lead": 0.88,
+   "used": 0.5,
+   "clean": 0.25
   }
  },
  "lobby": {
   "phase": [
-   1.85,
-   2.14,
-   2.39
+   1.72,
+   2.01,
+   2.13
   ],
-  "withIt": 1.1,
-  "without": 0.85,
-  "after": 0.18,
+  "withIt": 1.05,
+  "without": 0.86,
+  "payoff": 0.5,
+  "afterKill": 0.1,
   "pts": {
    "fight": 0.46,
    "lead": 0.6,
