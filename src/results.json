@@ -1,41 +1,41 @@
 {
- "sample": 19,
+ "sample": 20,
  "you": {
   "phase": [
-   1.77,
-   3.14,
-   3.04
+   1.84,
+   3.29,
+   3.3
   ],
-  "withIt": 1.48,
-  "without": 0.96,
-  "after": 0.27,
+  "withIt": 1.5,
+  "without": 0.94,
+  "after": 0.26,
   "pts": {
-   "fight": 0.74,
-   "lead": 0.58,
-   "used": 0.47,
-   "clean": 0.16
+   "fight": 0.75,
+   "lead": 0.6,
+   "used": 0.45,
+   "clean": 0.2
   }
  },
  "lobby": {
   "phase": [
-   1.87,
-   2.17,
-   2.48
+   1.85,
+   2.14,
+   2.39
   ],
-  "withIt": 1.11,
+  "withIt": 1.1,
   "without": 0.85,
-  "after": 0.17,
+  "after": 0.18,
   "pts": {
-   "fight": 0.47,
+   "fight": 0.46,
    "lead": 0.6,
-   "used": 0.45,
-   "clean": 0.18
+   "used": 0.46,
+   "clean": 0.17
   }
  },
  "usual": {
   "jungle": 1.85,
-  "mid": 1.89,
-  "bot": 1.48
+  "mid": 1.84,
+  "bot": 1.45
  },
  "games": [
   {
@@ -245,6 +245,34 @@
     "10:22",
     "12:21",
     "15:59"
+   ]
+  },
+  {
+   "at": "2026-12-31T17:02",
+   "c": "Viego",
+   "role": "jungle",
+   "won": true,
+   "kda": "13/2/9",
+   "x": [
+    "fight",
+    "lead",
+    "clean"
+   ],
+   "with": [
+    34,
+    18
+   ],
+   "without": [
+    11,
+    15
+   ],
+   "used": [
+    7,
+    16
+   ],
+   "wasted": [
+    "7:51",
+    "23:33"
    ]
   }
  ]
