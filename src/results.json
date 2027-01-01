@@ -1,45 +1,45 @@
 {
- "sample": 8,
+ "sample": 9,
  "you": {
   "phase": [
-   3.11,
-   3.89,
-   5.3
+   2.78,
+   4,
+   6.2
   ],
-  "withIt": 1.7,
-  "without": 1.03,
-  "payoff": 0.52,
-  "alone": 0.36,
-  "afterKill": 0.11,
+  "withIt": 1.75,
+  "without": 1.05,
+  "payoff": 0.53,
+  "alone": 0.37,
+  "afterKill": 0.12,
   "pts": {
-   "fight": 0.88,
-   "lead": 0.88,
-   "used": 0.63,
-   "clean": 0.25
+   "fight": 0.89,
+   "lead": 0.89,
+   "used": 0.67,
+   "clean": 0.22
   }
  },
  "lobby": {
   "phase": [
-   1.72,
-   2.01,
-   2.13
+   1.75,
+   2,
+   2.15
   ],
   "withIt": 1.05,
   "without": 0.86,
-  "payoff": 0.55,
-  "alone": 0.27,
-  "afterKill": 0.1,
+  "payoff": 0.56,
+  "alone": 0.25,
+  "afterKill": 0.09,
   "pts": {
    "fight": 0.46,
-   "lead": 0.6,
-   "used": 0.57,
+   "lead": 0.59,
+   "used": 0.59,
    "clean": 0.17
   }
  },
  "usual": {
   "jungle": 2.03,
-  "mid": 1.95,
-  "bot": 1.52
+  "mid": 1.97,
+  "bot": 1.48
  },
  "games": [
   {
@@ -278,6 +278,36 @@
    "wasted": [
     "7:51",
     "23:33"
+   ]
+  },
+  {
+   "at": "2027-01-01T14:23",
+   "c": "Nidalee",
+   "role": "jungle",
+   "won": true,
+   "kda": "13/6/11",
+   "x": [
+    "fight",
+    "lead",
+    "used"
+   ],
+   "with": [
+    35,
+    16
+   ],
+   "without": [
+    8,
+    6
+   ],
+   "used": [
+    7,
+    12
+   ],
+   "wasted": [
+    "4:17",
+    "6:54",
+    "9:15",
+    "20:08"
    ]
   }
  ]
