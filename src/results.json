@@ -1,46 +1,46 @@
 {
- "sample": 14,
+ "sample": 15,
  "you": {
   "phase": [
-   2.26,
-   3.77,
-   4.31
+   2.39,
+   4.17,
+   4.05
   ],
-  "withIt": 1.52,
-  "without": 1,
-  "payoff": 0.52,
-  "alone": 0.28,
-  "paid": 0.2,
-  "afterKill": 0.12,
+  "withIt": 1.53,
+  "without": 0.94,
+  "payoff": 0.47,
+  "alone": 0.31,
+  "paid": 0.19,
+  "afterKill": 0.11,
   "pts": {
-   "fight": 0.71,
-   "lead": 0.79,
-   "used": 0.64,
-   "clean": 0.29
+   "fight": 0.73,
+   "lead": 0.8,
+   "used": 0.6,
+   "clean": 0.27
   }
  },
  "lobby": {
   "phase": [
-   1.81,
-   2,
-   2.37
+   1.79,
+   1.97,
+   2.27
   ],
-  "withIt": 1.09,
-  "without": 0.86,
-  "payoff": 0.56,
-  "alone": 0.27,
+  "withIt": 1.08,
+  "without": 0.87,
+  "payoff": 0.55,
+  "alone": 0.28,
   "paid": 0.15,
   "afterKill": 0.09,
   "pts": {
    "fight": 0.46,
    "lead": 0.57,
    "used": 0.59,
-   "clean": 0.18
+   "clean": 0.17
   }
  },
  "usual": {
   "jungle": 1.93,
-  "mid": 1.96,
+  "mid": 1.94,
   "bot": 1.52
  },
  "games": [
@@ -456,6 +456,35 @@
     "12:48",
     "16:03",
     "26:15"
+   ]
+  },
+  {
+   "at": "2027-01-02T18:22",
+   "c": "Hwei",
+   "role": "mid",
+   "won": false,
+   "kda": "22/7/17",
+   "x": [
+    "fight",
+    "lead"
+   ],
+   "with": [
+    48,
+    29
+   ],
+   "without": [
+    18,
+    30
+   ],
+   "used": [
+    4,
+    22
+   ],
+   "wasted": [
+    "26:02",
+    "33:35",
+    "35:45",
+    "47:07"
    ]
   }
  ]
