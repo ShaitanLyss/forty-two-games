@@ -1,5 +1,5 @@
 // The scoring rules, used by research/score.mjs to compute points and by build.mjs to describe them.
-export const LIM={leadGold:500,leadBy:15,wonMin:3,payoffShare:.5,payoffSec:90,payoffFrom:5,campCs:8,aloneFrom:14,aloneRange:2500,minPerDeath:15,tradeSec:60,tradeRange:4000};
+export const LIM={leadGold:500,leadBy:15,wonMin:3,payoffShare:.5,payoffSec:90,payoffFrom:5,campCs:8,aloneFrom:14,paidSec:12,aloneRange:2500,minPerDeath:15,tradeSec:60,tradeRange:4000};
 const n=['zero','one','two','three','four','five'];
 export const RULES=[
 ['fight','Fights','Your team wins the fights you’re in, and does better in them than in the fights you miss.'],

@@ -10,6 +10,7 @@
   "without": 1.17,
   "payoff": 0.55,
   "alone": 0.3,
+  "paid": 0.21,
   "afterKill": 0.12,
   "pts": {
    "fight": 0.77,
@@ -28,6 +29,7 @@
   "without": 0.84,
   "payoff": 0.56,
   "alone": 0.26,
+  "paid": 0.15,
   "afterKill": 0.09,
   "pts": {
    "fight": 0.46,

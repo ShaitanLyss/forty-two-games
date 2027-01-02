@@ -74,11 +74,12 @@ ${[[46,62],[42,86],[62,78],[74,112],[98,118],[88,98],[114,98],[118,74],[98,82],[
 ['Playing from behind','You’ve won games from 5,000 to 7,500 gold down.']].map(([t,p])=>`<li><b>${t}</b>${p}</li>`).join('')}</ul></div>
 <div class="ev"><h3>Work on</h3><ul class="tick">${[
 ['75 CS at 10:00','You’ve done 84 and 73. The way there is earlier recalls, not better last hits.'],
-['Staying near someone after lane','39% of your late deaths as an ADC had no teammate near. For Emerald ADCs it’s about 22%.'],
+['Staying near someone after lane','On December 31, 39% of your late deaths as an ADC had no teammate near. Across all your games since then it’s already going down.'],
 ['Looking at the closest pit','Before you leave a won fight. If it’s up, close and safe, take it. If not, go to your camps.'],
 ['Reading your support by level 3','When yours is winning, you die 1.6 times before 14:00. When yours is losing, 4.2 times. Pick your trades for the support you have, not the one the champion should be.'],
 ['Counting their return','An enemy is back in lane about 35 seconds after an early death. Be gone by then.']].map(([t,p])=>`<li><b>${t}</b>${p}</li>`).join('')}</ul></div>
 <div class="dn"><h3>Drop</h3><ul class="tick">${[
+['Staying after the kill','Before you go for it, know how you’ll leave. Keep one dash, or step back as soon as they fall.'],
 ['Staying in lane on low health','You can’t reach the minions, and one hit sends you home anyway.'],
 ['Leaving lane for a lost fight','No healthy teammate there? Take the wave.'],
 ['Walking home through the river','Right after a won fight in mid, the rest of their team may be on that path. Go back through your own side.'],
@@ -151,7 +152,7 @@ vis:`<div class="vis"><h3>The palette</h3><p>Decide what you need first: damage,
 <section id="ledger" data-theme-zone="runeterra" data-name="Your scores" data-sub="${plan.length} of 42 games"><div class="wrap"><h2>What your games say</h2><p class="lead">From the ${D.sample} games of this plan, compared with the nine other players in each one.</p>
 <div class="find"><div><h3>${claim('You start ahead, then pull away',Y.phase.every((v,i)=>v>=L.phase[i]*1.25)&&Y.phase[2]/L.phase[2]>Y.phase[0]/L.phase[0])}</h3><p>Kills and assists for each death. You’re already ahead early, and the gap grows as the game goes on.</p>${pair('Before 14 minutes',Y.phase[0],L.phase[0],top,one)}${pair('14 to 25 minutes',Y.phase[1],L.phase[1],top,one)}${pair('After 25 minutes',Y.phase[2],L.phase[2],top,one)}</div>
 <div><h3>${claim('Fights go better with you',Y.withIt>L.withIt*1.1&&Y.withIt/Y.without>L.withIt/L.without)}</h3><p>Your team’s kills for each death, in the fights you join and the ones you miss.</p>${pair('In the fight',Y.withIt,L.withIt,top,v=>v.toFixed(2))}${pair('Somewhere else',Y.without,L.without,top,v=>v.toFixed(2))}</div>
-<div><h3>${claim('You die alone too often',Y.alone>=L.alone*1.2)}</h3><p>Deaths after 14 minutes with no teammate near. This is where you have the most to gain, and it’s a habit, not a skill you lack.</p>${pair('Share of late deaths',Y.alone,L.alone,Math.max(Y.alone,L.alone)*1.4,pc)}</div></div>
+<div><h3>${claim('Your kills cost you too much',Y.paid>=L.paid*1.2)}</h3><p>Kills followed by your own death within 12 seconds. This is where you have the most to gain: get the kill, then get out.</p>${pair('Kills you died for',Y.paid,L.paid,Math.max(Y.paid,L.paid)*1.4,pc)}</div></div>
 <h2 class="h2b">Your scores</h2><p class="lead">Every game is scored out of four from the match data. Winning isn’t a point, because nine other people decide that too.</p>
 <ul class="crit">${RULES.map(([k,n,t])=>`<li><b>${n}</b><span>${t} <em>Others earn it in ${pc(L.pts[k])} of games.</em></span></li>`).join('')}</ul>
 <div class="ledger"><div id="blocks">${ledger}</div><aside class="verdict"><h3>Average per game</h3>${Object.keys(ROLE).map(k=>row(ROLE[k],COL[k],by(k),D.usual[k])).join('')}<p id="say">${verdict()}</p><h3 style="font-size:1.25rem;margin-top:20px">By champion</h3>${[['Aphelios','bot'],['Vayne','bot'],['Ziggs','bot'],['Viego','jungle'],['Kindred','jungle'],['Nidalee','jungle'],['Sylas','jungle'],['Azir','mid'],['Hwei','mid']].map(([c,k])=>row(c,COL[k],by(k,c))).join('')}</aside></div></div></section>
