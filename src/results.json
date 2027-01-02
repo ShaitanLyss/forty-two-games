@@ -1,45 +1,45 @@
 {
- "sample": 9,
+ "sample": 12,
  "you": {
   "phase": [
-   2.78,
-   4,
-   6.2
+   2.7,
+   3.44,
+   6.18
   ],
-  "withIt": 1.75,
-  "without": 1.05,
-  "payoff": 0.53,
-  "alone": 0.37,
+  "withIt": 1.7,
+  "without": 1.21,
+  "payoff": 0.57,
+  "alone": 0.34,
   "afterKill": 0.12,
   "pts": {
-   "fight": 0.89,
-   "lead": 0.89,
-   "used": 0.67,
-   "clean": 0.22
+   "fight": 0.83,
+   "lead": 0.83,
+   "used": 0.75,
+   "clean": 0.33
   }
  },
  "lobby": {
   "phase": [
-   1.75,
-   2,
-   2.15
+   1.74,
+   1.98,
+   2.22
   ],
-  "withIt": 1.05,
-  "without": 0.86,
-  "payoff": 0.56,
-  "alone": 0.25,
+  "withIt": 1.06,
+  "without": 0.85,
+  "payoff": 0.57,
+  "alone": 0.26,
   "afterKill": 0.09,
   "pts": {
-   "fight": 0.46,
-   "lead": 0.59,
+   "fight": 0.45,
+   "lead": 0.57,
    "used": 0.59,
-   "clean": 0.17
+   "clean": 0.18
   }
  },
  "usual": {
-  "jungle": 2.03,
-  "mid": 1.97,
-  "bot": 1.48
+  "jungle": 1.95,
+  "mid": 1.98,
+  "bot": 1.49
  },
  "games": [
   {
@@ -308,6 +308,91 @@
     "6:54",
     "9:15",
     "20:08"
+   ]
+  },
+  {
+   "at": "2027-01-02T15:10",
+   "c": "Kindred",
+   "role": "jungle",
+   "won": true,
+   "kda": "2/2/5",
+   "x": [
+    "fight",
+    "lead",
+    "used",
+    "clean"
+   ],
+   "with": [
+    10,
+    2
+   ],
+   "without": [
+    10,
+    6
+   ],
+   "used": [
+    4,
+    4
+   ],
+   "wasted": [
+    "12:31"
+   ]
+  },
+  {
+   "at": "2027-01-02T15:41",
+   "c": "Kindred",
+   "role": "jungle",
+   "won": true,
+   "kda": "8/3/5",
+   "x": [
+    "fight",
+    "lead",
+    "used",
+    "clean"
+   ],
+   "with": [
+    16,
+    10
+   ],
+   "without": [
+    19,
+    12
+   ],
+   "used": [
+    5,
+    7
+   ],
+   "wasted": [
+    "18:25"
+   ]
+  },
+  {
+   "at": "2027-01-02T16:16",
+   "c": "Viego",
+   "role": "jungle",
+   "won": true,
+   "kda": "5/7/3",
+   "x": [
+    "used"
+   ],
+   "with": [
+    13,
+    16
+   ],
+   "without": [
+    19,
+    7
+   ],
+   "used": [
+    3,
+    4
+   ],
+   "wasted": [
+    "13:31",
+    "18:47",
+    "20:15",
+    "22:25",
+    "24:07"
    ]
   }
  ]
