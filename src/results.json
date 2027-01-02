@@ -1,27 +1,28 @@
 {
- "sample": 17,
+ "sample": 18,
  "you": {
   "phase": [
-   2.48,
-   3.76,
+   2.61,
+   3.79,
    4.05
   ],
-  "withIt": 1.53,
-  "without": 0.94,
-  "payoff": 0.46,
+  "withIt": 1.55,
+  "without": 0.98,
+  "payoff": 0.47,
   "alone": 0.29,
-  "paid": 0.18,
-  "afterKill": 0.11,
+  "paid": 0.17,
+  "solo": 0.39,
+  "afterKill": 0.1,
   "pts": {
-   "fight": 0.71,
-   "lead": 0.82,
-   "used": 0.59,
-   "clean": 0.24
+   "fight": 0.67,
+   "lead": 0.83,
+   "used": 0.61,
+   "clean": 0.28
   }
  },
  "lobby": {
   "phase": [
-   1.75,
+   1.74,
    1.96,
    2.27
   ],
@@ -30,18 +31,19 @@
   "payoff": 0.55,
   "alone": 0.28,
   "paid": 0.15,
+  "solo": 0.24,
   "afterKill": 0.09,
   "pts": {
-   "fight": 0.45,
+   "fight": 0.44,
    "lead": 0.57,
-   "used": 0.57,
-   "clean": 0.18
+   "used": 0.56,
+   "clean": 0.19
   }
  },
  "usual": {
-  "jungle": 1.96,
-  "mid": 1.94,
-  "bot": 1.48
+  "jungle": 1.94,
+  "mid": 1.95,
+  "bot": 1.44
  },
  "games": [
   {
@@ -541,6 +543,33 @@
     "7:26",
     "15:43",
     "17:18"
+   ]
+  },
+  {
+   "at": "2027-01-03T02:37",
+   "c": "Aphelios",
+   "role": "bot",
+   "won": true,
+   "kda": "5/1/4",
+   "x": [
+    "lead",
+    "used",
+    "clean"
+   ],
+   "with": [
+    9,
+    2
+   ],
+   "without": [
+    9,
+    1
+   ],
+   "used": [
+    4,
+    5
+   ],
+   "wasted": [
+    "1:21"
    ]
   }
  ]
