@@ -1,27 +1,27 @@
 {
- "sample": 16,
+ "sample": 17,
  "you": {
   "phase": [
-   2.45,
-   3.94,
+   2.48,
+   3.76,
    4.05
   ],
-  "withIt": 1.54,
-  "without": 0.99,
-  "payoff": 0.47,
-  "alone": 0.3,
+  "withIt": 1.53,
+  "without": 0.94,
+  "payoff": 0.46,
+  "alone": 0.29,
   "paid": 0.18,
   "afterKill": 0.11,
   "pts": {
-   "fight": 0.69,
-   "lead": 0.81,
-   "used": 0.63,
-   "clean": 0.25
+   "fight": 0.71,
+   "lead": 0.82,
+   "used": 0.59,
+   "clean": 0.24
   }
  },
  "lobby": {
   "phase": [
-   1.76,
+   1.75,
    1.96,
    2.27
   ],
@@ -32,16 +32,16 @@
   "paid": 0.15,
   "afterKill": 0.09,
   "pts": {
-   "fight": 0.46,
-   "lead": 0.58,
+   "fight": 0.45,
+   "lead": 0.57,
    "used": 0.57,
    "clean": 0.18
   }
  },
  "usual": {
-  "jungle": 1.98,
+  "jungle": 1.96,
   "mid": 1.94,
-  "bot": 1.49
+  "bot": 1.48
  },
  "games": [
   {
@@ -512,6 +512,35 @@
    "wasted": [
     "4:32",
     "15:49"
+   ]
+  },
+  {
+   "at": "2027-01-03T02:10",
+   "c": "Vayne",
+   "role": "bot",
+   "won": false,
+   "kda": "7/4/1",
+   "x": [
+    "fight",
+    "lead"
+   ],
+   "with": [
+    8,
+    7
+   ],
+   "without": [
+    7,
+    17
+   ],
+   "used": [
+    1,
+    7
+   ],
+   "wasted": [
+    "1:52",
+    "7:26",
+    "15:43",
+    "17:18"
    ]
   }
  ]
